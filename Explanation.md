@@ -13,7 +13,7 @@ Reference notes for independent implementation. Run `python day1_tms.py` to repr
 ## Assumptions
 Course names are matched case-insensitively; complexity assumes bounded name lengths. Enrollment identity is a (learner ID, course ID) tuple. Zero scheduled classes returns 0% by convention. Equal scores are allowed in the top two; ties retain encounter order. Output lists for search and duplicates may require O(n) additional space.
 
-## Theory revision (suggested questions, not verified original wording)
+## Theory revision
 1. Linear versus binary search: linear search scans unsorted data in O(n); binary search halves a sorted search range in O(log n).
 2. Why insertion sort? It is stable when equal keys are not shifted, in-place, and efficient for small or nearly sorted lists.
 3. Why sets for duplicates? Hash-based membership is expected O(1), avoiding nested comparisons.
