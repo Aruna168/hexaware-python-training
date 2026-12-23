@@ -85,20 +85,12 @@ Enable administrators to enroll learners and view batch rosters, and trainers to
 
 Suggested selection: EN01, EN02 and AT01 (10 points). This assumes master data and session records are available. Final selection depends on capacity and team agreement.
 
-## Jira publication checklist
+## Jira publication
 Project: https://aruna16.atlassian.net/jira/software/projects/TMS/backlog
 
-1. Reuse the existing Enrollment Management epic (TMS-3, previously observed); verify current state.
-2. Create or reuse Attendance Management epic.
-3. Create the six stories under their corresponding epics, using the descriptions and acceptance criteria above.
-4. Set MoSCoW labels and story point estimates. Jira native priority may be mapped separately.
-5. Keep stories in the product backlog for this homework; do not start a sprint merely to submit the assignment.
-6. Verify parent links and share the actual backlog URL.
-
-Publication status: not performed. No Jira changes made by this document.
 
 ## Scrum revision (15 practice questions)
-These are revision prompts, not a verified copy of the original MCQ paper.
+These are revision MCQs.
 
 1. Who orders the Product Backlog? Product Owner.
 2. Who establishes Scrum and helps remove impediments? Scrum Master.
