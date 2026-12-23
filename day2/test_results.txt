@@ -1,0 +1,23 @@
+PASS | BST sorted traversal | expected=[20, 30, 40, 50, 60, 70, 80] | actual=[20, 30, 40, 50, 60, 70, 80]
+PASS | BST existing value | expected=True | actual=True
+PASS | BST missing value | expected=False | actual=False
+PASS | BST empty | expected=[] | actual=[]
+PASS | BST duplicate insertion | expected=[20, 30, 40, 50, 60, 70, 80] | actual=[20, 30, 40, 50, 60, 70, 80]
+PASS | Repeated IDs | expected=[102, 103] | actual=[102, 103]
+PASS | Unique IDs | expected=[] | actual=[]
+PASS | Repeated same ID | expected=[101] | actual=[101]
+PASS | Empty IDs | expected=[] | actual=[]
+PASS | BFS prerequisites | expected=['PB', 'AP', 'ML'] | actual=['PB', 'AP', 'ML']
+PASS | DFS prerequisites | expected=['SQL', 'DA'] | actual=['SQL', 'DA']
+PASS | Unknown course | expected=[] | actual=[]
+PASS | Acyclic graph | expected=False | actual=False
+PASS | Cyclic graph | expected=True | actual=True
+PASS | Score pair target 90 | expected=(20, 70) | actual=(20, 70)
+PASS | No score pair | expected=None | actual=None
+PASS | Equal scores | expected=(45, 45) | actual=(45, 45)
+PASS | Single score | expected=None | actual=None
+PASS | Three-day average | expected=[80.0, 80.0] | actual=[80.0, 80.0]
+PASS | Short attendance | expected=[] | actual=[]
+PASS | Exact window | expected=[60.0] | actual=[60.0]
+PASS | Invalid window | expected=[] | actual=[]
+22/22 tests passed

@@ -1,0 +1,76 @@
+Search: multiple
+Expected: [{'id': 101, 'course': 'Python', 'score': 80}, {'id': 103, 'course': 'Python', 'score': 90}]
+Actual: [{'id': 101, 'course': 'Python', 'score': 80}, {'id': 103, 'course': 'Python', 'score': 90}]
+Result: PASS
+
+Search: absent
+Expected: []
+Actual: []
+Result: PASS
+
+Search: empty
+Expected: []
+Actual: []
+Result: PASS
+
+Sort: ties
+Expected: [{'id': 102, 'course': 'Java', 'score': 90}, {'id': 103, 'course': 'Python', 'score': 90}, {'id': 101, 'course': 'Python', 'score': 80}]
+Actual: [{'id': 102, 'course': 'Java', 'score': 90}, {'id': 103, 'course': 'Python', 'score': 90}, {'id': 101, 'course': 'Python', 'score': 80}]
+Result: PASS
+
+Sort: empty
+Expected: []
+Actual: []
+Result: PASS
+
+Sort: single
+Expected: [{'id': 101, 'course': 'Python', 'score': 80}]
+Actual: [{'id': 101, 'course': 'Python', 'score': 80}]
+Result: PASS
+
+Duplicates: repeated
+Expected: [(1, 2)]
+Actual: [(1, 2)]
+Result: PASS
+
+Duplicates: distinct
+Expected: []
+Actual: []
+Result: PASS
+
+Duplicates: empty
+Expected: []
+Actual: []
+Result: PASS
+
+Attendance: partial
+Expected: 75.0
+Actual: 75.0
+Result: PASS
+
+Attendance: zero total
+Expected: 0.0
+Actual: 0.0
+Result: PASS
+
+Attendance: full
+Expected: 100.0
+Actual: 100.0
+Result: PASS
+
+Top two: ties
+Expected: [{'id': 102, 'course': 'Java', 'score': 90}, {'id': 103, 'course': 'Python', 'score': 90}]
+Actual: [{'id': 102, 'course': 'Java', 'score': 90}, {'id': 103, 'course': 'Python', 'score': 90}]
+Result: PASS
+
+Top two: single
+Expected: [{'id': 101, 'course': 'Python', 'score': 80}]
+Actual: [{'id': 101, 'course': 'Python', 'score': 80}]
+Result: PASS
+
+Top two: empty
+Expected: []
+Actual: []
+Result: PASS
+
+15 tests passed.

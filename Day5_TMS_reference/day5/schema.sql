@@ -1,0 +1,11 @@
+IF DB_ID('TMS_DB') IS NULL CREATE DATABASE TMS_DB;
+GO
+USE TMS_DB;
+GO
+CREATE TABLE Learner(Learner_ID INT PRIMARY KEY, Learner_Name VARCHAR(100) NOT NULL, Email VARCHAR(100) NOT NULL UNIQUE, City VARCHAR(100) DEFAULT 'Karur');
+CREATE TABLE Course(Course_ID INT PRIMARY KEY, Course_Name VARCHAR(100) NOT NULL, Fee DECIMAL(10,2) CHECK(Fee>0), Duration_Days INT CHECK(Duration_Days>0));
+CREATE TABLE Trainer(Trainer_ID INT PRIMARY KEY, Trainer_Name VARCHAR(100) NOT NULL, Email VARCHAR(100) UNIQUE);
+CREATE TABLE Batch(Batch_ID INT PRIMARY KEY, Batch_Name VARCHAR(100) NOT NULL, Course_ID INT NOT NULL REFERENCES Course(Course_ID), Trainer_ID INT NOT NULL REFERENCES Trainer(Trainer_ID));
+CREATE TABLE Enrollment(Enrollment_ID INT PRIMARY KEY, Learner_ID INT NOT NULL REFERENCES Learner(Learner_ID), Batch_ID INT NOT NULL REFERENCES Batch(Batch_ID), Enrollment_Date DATE DEFAULT GETDATE(), UNIQUE(Learner_ID,Batch_ID));
+CREATE TABLE Attendance(Attendance_ID INT PRIMARY KEY, Enrollment_ID INT NOT NULL REFERENCES Enrollment(Enrollment_ID), Attendance_Date DATE NOT NULL, Status VARCHAR(10) NOT NULL CHECK(Status IN ('Present','Absent')), UNIQUE(Enrollment_ID,Attendance_Date));
+CREATE TABLE Assessment_Score(Score_ID INT PRIMARY KEY, Enrollment_ID INT NOT NULL REFERENCES Enrollment(Enrollment_ID), Assessment_Name VARCHAR(100) NOT NULL, Score DECIMAL(5,2) CHECK(Score BETWEEN 0 AND 100), UNIQUE(Enrollment_ID,Assessment_Name));
